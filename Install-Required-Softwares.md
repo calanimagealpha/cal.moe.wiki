@@ -17,7 +17,7 @@ and run the installer to install `git`
 
 Run `brew install git`
 
-**Verification**  
+### Verification
 To verify the installation, run `git -v`. You should see git version such as `git version 2.38.1.windows.1`.
 
 ## Installing Node.js, pnpm
@@ -36,7 +36,7 @@ To verify the installation, run `git -v`. You should see git version such as `gi
 
 - Run `brew install nvm`
 
-**Verification**
+### Verification
 To verify the installation, run `nvm -v`. You should see nvm version number such as `1.1.10`.
 
 ### Install Node.js
@@ -50,7 +50,7 @@ To verify the installation, run `node -v`. You should see node version number su
 
 Run `npm install -g pnpm`
 
-**Verification**
+### Verification
 To verify the installation, run `pnpm -v`. You should see pnpm version number such as `7.17.1`.
 
 ## Install PHP
@@ -106,8 +106,13 @@ Run `brew install php`
 
 
 ### Verification
+**Windows**  
 To verify the installation, press `Win + X` and select `Windows Powershell (Admin)` to open new console window.  
 Then, run `php -v`. You should see PHP version info like below
+
+**Mac**  
+Run `php -v`
+
 ```
 PHP 8.1.13 (cli) (built: Nov 22 2022 15:49:14) (ZTS Visual C++ 2019 x64)
 Copyright (c) The PHP Group
